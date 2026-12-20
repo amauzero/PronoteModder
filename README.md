@@ -25,10 +25,17 @@ The release contains the pre-built tools, base APK and keystore. Extract them in
 - 10 color themes (Gray, OLED Black, Blue, Electric Blue, Pink, Green, Purple, Red, Orange, Cyan)
 - Hide profile photo (neutral silhouette)
 - Color-coded grades (green / orange / red)
+- Hide 'Group average' under grades
 - Hide banners, widgets, footer
 - Compact 52px header with larger icons
 - Clean sidebar (Notifications, Contact, Disconnect)
 - Fast 120ms animations (zero color flash)
+- Themed loading cover on page navigation (no unthemed Pronote flash)
+- Gray out finished / past courses in the timetable
+- Arrow labels (`Student's overall average ->` instead of `:`)
+- My profile: only keep Student number (INE)
+- Cafeteria menu widget under Agenda on homepage
+- Unjustified absences / tardiness in red
 - Disable Firebase / HMS telemetry
 
 ## Requirements
